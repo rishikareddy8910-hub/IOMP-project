@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b1120;
+    color: #f1f5f9;
+  }
+
+  /* Subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b1120;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+/* React Flow dark theme overrides */
+.react-flow__controls {
+  background: #11192c;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.react-flow__controls-button {
+  background: #11192c;
+  border-bottom: 1px solid #1e293b;
+  color: #cbd5e1;
+  fill: #cbd5e1;
+}
+
+.react-flow__controls-button:hover {
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+.react-flow__attribution {
+  background: rgba(11, 17, 32, 0.85);
+  color: #94a3b8;
+  border-top-left-radius: 6px;
+  padding: 2px 6px;
+}
+
+.react-flow__attribution a {
+  color: #93c5fd;
+}
